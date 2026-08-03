@@ -41,7 +41,7 @@ export default function AboutScreen({ navigation }: Props) {
         </Text>
       </View>
 
-      {/* goBack pops the current screen off the stack */}
+      { }
       <TouchableOpacity
         style={styles.outlineButton}
         onPress={() => navigation.goBack()}

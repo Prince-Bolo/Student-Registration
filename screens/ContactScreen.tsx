@@ -18,8 +18,7 @@ export default function ContactScreen({ navigation }: Props) {
 
       <Text style={styles.sectionTitle}>SCHOOL</Text>
 
-      {/* Each row uses flexDirection row so the label sits on the left
-          and the value on the right */}
+      { }
       <View style={styles.row}>
         <Text style={styles.label}>Email</Text>
         <Text style={styles.value}>registrar@school.edu.ph</Text>

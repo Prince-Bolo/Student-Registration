@@ -8,8 +8,6 @@ type Props = {
 };
 
 export default function ProfileScreen({ navigation, route }: Props) {
-  // The name was passed from HomeScreen using navigate('Profile', { name })
-  // The ?? part is a fallback in case nothing was passed.
   const name = route.params?.name ?? 'Student Name';
 
   return (

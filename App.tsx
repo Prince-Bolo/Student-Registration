@@ -7,13 +7,11 @@ import AboutScreen from './screens/AboutScreen';
 import ContactScreen from './screens/ContactScreen';
 import ProfileScreen from './screens/ProfileScreen';
 
-// Creates the stack. Screens get pushed on top of each other,
-// and the back button pops them off.
+
 const Stack = createNativeStackNavigator();
 
 export default function App() {
   return (
-    // NavigationContainer must wrap everything. It holds the navigation state.
     <NavigationContainer>
       <Stack.Navigator
         initialRouteName="Home"
@@ -23,7 +21,7 @@ export default function App() {
           headerTitleStyle: { fontWeight: 'bold' },
         }}
       >
-        {/* Each screen is registered here with a name we can navigate to */}
+        { }
         <Stack.Screen
           name="Home"
           component={HomeScreen}

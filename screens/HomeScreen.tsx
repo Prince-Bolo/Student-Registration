@@ -2,12 +2,10 @@ import React from 'react';
 import { View, Text, TouchableOpacity, ScrollView } from 'react-native';
 import { styles } from '../styles/styles';
 
-// TypeScript type for the props this screen receives.
 type Props = {
   navigation: any;
 };
 
-// Change these to your own details
 const STUDENT_NAME = 'Prince Venmar T. Bolo';
 const STUDENT_COURSE = 'BSIT - 4th Year';
 
@@ -24,7 +22,7 @@ export default function HomeScreen({ navigation }: Props) {
 
       <Text style={styles.sectionTitle}>MENU</Text>
 
-      {/* navigation.navigate moves to a screen registered in App.tsx */}
+      { }
       <TouchableOpacity
         style={styles.button}
         onPress={() => navigation.navigate('Profile', { name: STUDENT_NAME })}

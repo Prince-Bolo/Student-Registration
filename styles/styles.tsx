@@ -1,6 +1,5 @@
 import { StyleSheet } from 'react-native';
 
-// One place for all the colors so the whole app stays consistent.
 export const colors = {
   primary: '#1E3A5F',
   accent: '#3AAFA9',
@@ -10,10 +9,7 @@ export const colors = {
   muted: '#6B7A8A',
 };
 
-// StyleSheet.create keeps the styles in one object that React Native
-// can reuse instead of rebuilding it on every render.
 export const styles = StyleSheet.create({
-  // Flexbox: flex 1 makes the screen fill the whole available space
   container: {
     flex: 1,
     backgroundColor: colors.background,
@@ -75,7 +71,6 @@ export const styles = StyleSheet.create({
     color: colors.muted,
     lineHeight: 20,
   },
-  // Flexbox: row puts the label and value side by side
   row: {
     flexDirection: 'row',
     justifyContent: 'space-between',
