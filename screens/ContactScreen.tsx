@@ -21,12 +21,12 @@ export default function ContactScreen({ navigation }: Props) {
       { }
       <View style={styles.row}>
         <Text style={styles.label}>Email</Text>
-        <Text style={styles.value}>registrar@school.edu.ph</Text>
+        <Text style={styles.value}>smciligan.edu.ph</Text>
       </View>
 
       <View style={styles.row}>
         <Text style={styles.label}>Phone</Text>
-        <Text style={styles.value}>(063) 000 0000</Text>
+        <Text style={styles.value}>(063) 9356 251 955</Text>
       </View>
 
       <View style={styles.row}>

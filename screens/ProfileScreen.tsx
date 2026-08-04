@@ -25,7 +25,7 @@ export default function ProfileScreen({ navigation, route }: Props) {
 
       <View style={styles.row}>
         <Text style={styles.label}>Student ID</Text>
-        <Text style={styles.value}>2022-00000</Text>
+        <Text style={styles.value}>C23-1357</Text>
       </View>
 
       <View style={styles.row}>
